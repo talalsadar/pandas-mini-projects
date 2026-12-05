@@ -1,65 +1,67 @@
-# Personal Expense Tracker
+<div align="center">
 
-A mini project that uses Python and pandas to analyse personal expenses in Pakistani rupees (PKR).
+# 🐼 Pandas Mini Projects
 
-## Questions answered
+**Learning data analysis with Python, one project at a time**
 
-- How much was spent in each category?
-- How much was spent in each month?
-- What was the biggest single expense?
-- What share of spending was cash versus online?
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Learning%20in%20progress-brightgreen)
 
-## Results
+</div>
 
-These results come from the **sample (made-up) data** in `expenses.csv`: 20 expenses, September to November 2026, totalling **PKR 67,330**.
+---
 
-| Category | Amount (PKR) |
-|---|---:|
-| Groceries | 19,300 |
-| Education | 16,200 |
-| Bills | 10,550 |
-| Shopping | 10,000 |
-| Transport | 5,230 |
-| Food | 3,100 |
-| Health | 2,950 |
+## 👋 About
 
-| Month | Amount (PKR) |
-|---|---:|
-| September 2026 | 20,400 |
-| October 2026 | 25,980 |
-| November 2026 | 20,950 |
+This repository is my collection of small **Python pandas** projects. Each one takes a dataset, cleans it and answers practical questions about it.
 
-- **Biggest single expense:** Course fee, PKR 15,000 (online, 8 October 2026)
-- **Cash vs online (by amount):** Cash 25.2%, Online 74.8%
+## 📂 Projects
 
-## Skills used
+| # | Project | What it answers | Skills |
+|:-:|---|---|---|
+| 01 | 💰 [Personal Expense Tracker](day-01-expense-tracker/) | Spending by category and month, biggest expense, cash vs online share | Cleaning, `groupby`, dates |
 
-- Loading CSV files with `read_csv`
-- Cleaning text, dates and numbers, and removing invalid rows
-- Grouping and summing with `groupby`
-- Filtering rows to find the maximum value
-- Calculating percentage shares
+*More projects coming soon.* 🚀
 
-## How to run
+## 🎯 Skills I'm Practising
 
-```bash
-pip install -r requirements.txt
-python expense_tracker.py
+- 📥 Loading and exploring CSV files
+- 🧹 Cleaning messy data
+- 🔍 Filtering and sorting
+- 📊 Grouping and summarising
+- 📅 Working with dates
+- 💡 Turning numbers into insights
+
+## 🗂️ Repository Structure
+
+```text
+pandas-mini-projects/
+├── README.md
+└── day-01-expense-tracker/
+    ├── README.md
+    ├── expense_tracker.py
+    ├── expenses.csv
+    └── requirements.txt
 ```
 
-## Data format
+## ▶️ How to Run
 
-| Column | Description |
-|---|---|
-| `date` | Date as `YYYY-MM-DD` |
-| `category` | Type of expense, such as Food or Bills |
-| `item` | What was bought or paid for |
-| `amount_pkr` | Amount as a plain number |
-| `payment_mode` | `Cash` or `Online` (any non-cash mode counts as online) |
+1. **Download** this repository (**Code** → **Download ZIP**) and unzip it.
+2. **Install pandas**
+   ```bash
+   pip install pandas
+   ```
+3. **Open a project folder** in your terminal and run its script:
+   ```bash
+   cd day-01-expense-tracker
+   python expense_tracker.py
+   ```
 
-## Project files
+---
 
-- `expense_tracker.py`: analysis script
-- `expenses.csv`: sample data
-- `requirements.txt`: dependencies
+<div align="center">
 
+⭐ **If you find these projects helpful, consider giving the repository a star!** ⭐
+
+</div>
